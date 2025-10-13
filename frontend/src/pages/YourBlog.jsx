@@ -87,7 +87,7 @@ const YourBlog = () => {
                 <TableRow key={index}>
                   <TableCell className="flex gap-4 items-center">
                     <img src={item.thumbnail} className='w-20 h-20 object-contain hidden md:block rounded-md' alt="thumbnail" />
-                    <h1 onClick={()=> navigate(`/blogs/${item._id}`)} className="hover:underline cursor-pointer w-[70px] md:w-[250px] overflow-hidden scroll-text">{item.title}</h1>
+                    <h1 onClick={()=> navigate(`/blogs/${item._id}`)} className="hover:underline cursor-pointer w-[70px] md:w-[250px] overflow-hidden scroll-text">{item.title.slice(0,7)}</h1>
                   </TableCell>
                   <TableCell>{item.category}</TableCell>
                   <TableCell>{formatDate(index)}</TableCell>
