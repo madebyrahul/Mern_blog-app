@@ -40,7 +40,7 @@ const Signup = () => {
     console.log(user)
     try {
       dispatch(setLoading(true))
-      const res = await axios.post(`http://localhost:8000/api/v1/user/register`, user, {
+      const res = await axios.post(`https://mern-blog-app-jku8.onrender.com/api/v1/user/register`, user, {
         headers: {
           "Content-Type": "application/json"
         },
