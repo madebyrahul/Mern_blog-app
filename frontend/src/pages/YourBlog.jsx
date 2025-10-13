@@ -89,7 +89,7 @@ const YourBlog = () => {
                     <img src={item.thumbnail} className='w-20 h-20 object-contain hidden md:block rounded-md' alt="thumbnail" />
                     <h1 onClick={()=> navigate(`/blogs/${item._id}`)} className="hover:underline cursor-pointer w-[70px] md:w-[150px] overflow-hidden scroll-text">{item.title.slice(0,7)}</h1>
                   </TableCell>
-                  <TableCell>{item.category}</TableCell>
+                  <TableCell>{item.category.slice(0,8)}</TableCell>
                   <TableCell>{formatDate(index)}</TableCell>
                   <TableCell className='text-center'>
                     
